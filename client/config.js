@@ -1,4 +1,4 @@
-export const serverUrl = import.meta.env.VITE_BACKEND_URL;
+export const serverUrl = import.meta.env.VITE_SERVER_URL;
 
 const checkConfig = (server) => {
   let config = {};
